@@ -2,7 +2,7 @@ import logging
 import os
 import re
 
-USER_AGENT = "BooksScraperBot/1.0 (+https://github.com/YOUR_USERNAME/books-scraper)"
+USER_AGENT = "BooksScraperBot/1.0 (+https://github.com/abdussalamabubakarmuhammad92-coder/books-scraper)"
 
 
 def setup_logging(log_level=logging.INFO):
