@@ -22,7 +22,7 @@ A configurable, polite web scraper that collects book data (title, price, rating
 ### Installation
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/books-scraper.git
+git clone https://github.com/abdussalamabubakarmuhammad92-coder/books-scraper.git
 cd books-scraper
 pip install -r requirements.txt
 ```
