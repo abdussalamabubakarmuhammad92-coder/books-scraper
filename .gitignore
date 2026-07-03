@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+scraper.log
+venv/
+.venv/
+*.egg-info/
+books.json
+scraper.log
